@@ -1,16 +1,18 @@
-## Hi there 👋
+Hi, I’m Sasmithaa 👋
+🎓 Computer Science Student
 
-<!--
-**Sasmithaa0833/Sasmithaa0833** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+About Me
+🌱 Currently learning Java and C programming.
+💻 Interested in Software Development.
+☁️ Exploring Cloud Computing and Cybersecurity.
+🚀 Building projects and improving my programming skills.
+Projects
+Deposit and Withdraw: A Java-based banking application.
+Haven: A cooperative service platform – working prototype (team project).
+Achievements
+SIH 2026 – Shortlisted (Team Elyndra)
+Thiran Kalam – Shortlisted
+Languages I’m Learning
+C
+Java
+Thanks for visiting my profile! 😊
